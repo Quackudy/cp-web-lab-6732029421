@@ -61,11 +61,11 @@ export function GreetForm() {
       />
       <button
         type="submit"
-        disabled={status === "loading"}
+       disabled={status === "loading"}
         className="mt-6 inline-flex rounded-full bg-zinc-950 px-5 py-3 text-sm font-medium text-white transition-colors hover:bg-zinc-800 disabled:opacity-50"
       >
         {status === "loading" ? "Asking backend..." : "Get greeting"}
-      </button>
+      </button> 
 
       {message !== null && (
         <p role="status" className="mt-6 text-base text-zinc-700">
